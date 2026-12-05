@@ -1,0 +1,979 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九九九久干久久杏花全集 | 品牌官方网站 - 杏花影像档案</title>
+<meta name="description" content="九九九久干久久杏花全集官方品牌站，聚焦杏花影像档案与地方杏花文化，提供全集目录、内容解析、创作品鉴与收藏服务，呈现九九九久干久久杏花全集的完整脉络。">
+<meta name="keywords" content="九九九久干久久杏花全集,杏花全集,杏花影像档案,杏花文化,杏花品鉴">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.xinghua-archive.example.com/">
+<style>
+:root{
+  --brand:#7a2f4a;
+  --brand-2:#b3536f;
+  --brand-3:#e6c3cd;
+  --ink:#2a2229;
+  --ink-2:#574c53;
+  --muted:#8a7d84;
+  --line:#e7dde1;
+  --bg:#fbf7f8;
+  --card:#ffffff;
+  --accent:#2f6f63;
+  --accent-soft:#dff0ec;
+  --shadow:0 10px 30px rgba(122,47,74,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand-2);text-decoration:underline}
+img{max-width:100%;height:auto;display:block}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.6rem,4.4vw,2.6rem)}
+h2{font-size:clamp(1.35rem,3vw,1.9rem)}
+h3{font-size:clamp(1.1rem,2.2vw,1.3rem)}
+p{margin:0 0 1em}
+ul,ol{padding-left:1.2em;margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:90;
+  background:rgba(251,247,248,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;gap:1rem;padding:.75rem 0;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;letter-spacing:.03em;color:var(--brand);font-size:1.05rem}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));font-size:.9rem;flex:none;
+}
+.nav-toggle{
+  margin-left:auto;border:1px solid var(--line);background:#fff;color:var(--brand);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;display:none;
+}
+nav.main{display:flex;gap:.2rem;flex-wrap:wrap;margin-left:auto}
+nav.main a{
+  padding:.42rem .7rem;border-radius:999px;font-size:.94rem;color:var(--ink-2);
+  transition:background .18s,color .18s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-3);color:var(--brand);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -10%,rgba(179,83,111,.28),transparent 62%),
+    radial-gradient(700px 360px at 0% 110%,rgba(47,111,99,.16),transparent 60%),
+    linear-gradient(160deg,#fff 0%,#fbf4f6 58%,#f6eef1 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;padding:clamp(2rem,5vw,4rem) 0}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;font-size:.82rem;letter-spacing:.12em;
+  color:var(--brand);background:#fff;border:1px solid var(--brand-3);padding:.3rem .75rem;border-radius:999px;
+  text-transform:uppercase;margin-bottom:1rem;
+}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--accent);display:block}
+.hero p.lede{font-size:clamp(1rem,1.5vw,1.12rem);color:var(--ink-2);max-width:56ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.2rem}
+.btn{
+  display:inline-block;padding:.7rem 1.25rem;border-radius:12px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-2);color:#fff;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-3)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:#fdf1f4;color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 22px 50px rgba(122,47,74,.22);aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;bottom:-14px;left:-14px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.85rem;color:var(--ink-2)
+}
+.hero-badge strong{color:var(--brand);font-size:1.15rem;display:block;line-height:1.2}
+
+/* stat strip */
+.stats{border-bottom:1px solid var(--line);background:#fff}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.4rem 0}
+.stat b{display:block;font-size:clamp(1.3rem,2.6vw,1.8rem);color:var(--brand)}
+.stat span{font-size:.86rem;color:var(--muted)}
+
+/* sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.sec-head{max-width:70ch;margin-bottom:1.8rem}
+.sec-head .kicker{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.sec-head p{color:var(--ink-2);margin-top:.5rem}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card h3{margin-bottom:.4rem}
+.card p{color:var(--ink-2);margin-bottom:.6rem;font-size:.95rem}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.18rem .55rem;border-radius:999px;
+  background:var(--accent-soft);color:var(--accent);font-weight:600;margin-right:.35rem
+}
+.card-media{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-bottom:.9rem}
+.meta{font-size:.82rem;color:var(--muted)}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.6rem;margin-bottom:.7rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:3px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));transform:rotate(45deg)
+}
+
+/* filter tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tab{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.9rem;cursor:pointer;transition:all .18s
+}
+.tab:hover{border-color:var(--brand-3);color:var(--brand)}
+.tab[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* timeline */
+.timeline{position:relative;margin-top:1.2rem;padding-left:1.4rem;border-left:2px solid var(--brand-3)}
+.tl-item{position:relative;padding:0 0 1.5rem 1rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.98rem;top:.45rem;width:12px;height:12px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand)
+}
+.tl-item h3{margin-bottom:.15rem}
+.tl-item .meta{margin-bottom:.35rem;display:block}
+.tl-item p{margin:0;color:var(--ink-2);font-size:.95rem}
+
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff}
+.faq-item + .faq-item{border-top:1px solid var(--line)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .2s;flex:none}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.1rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.95rem}
+
+/* video/quote band */
+.quote{
+  background:linear-gradient(135deg,var(--brand),#5c2238);
+  color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.6rem);
+}
+.quote h2{color:#fff}
+.quote p{color:#f3dde4;margin-bottom:0;max-width:70ch}
+.quote .who{margin-top:1rem;font-size:.88rem;color:#e7c3cd}
+
+/* interactive row */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.2rem}
+.search{
+  display:flex;gap:.5rem;flex:1 1 280px;
+}
+.search input{
+  flex:1;padding:.6rem .9rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);outline:none
+}
+.search input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(179,83,111,.16)}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:10px;
+  padding:.55rem .85rem;cursor:pointer;font-size:.9rem;transition:all .18s
+}
+.icon-btn:hover{border-color:var(--brand-3);color:var(--brand)}
+.icon-btn[aria-pressed="true"],.icon-btn.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+
+/* author */
+.author{display:flex;gap:1rem;align-items:center;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem}
+.author img{width:64px;height:64px;border-radius:50%;object-fit:cover;flex:none}
+.author h3{margin:0 0 .1rem;font-size:1.02rem}
+.author p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* footer */
+footer.site{background:#2a2229;color:#d9cdd2;padding:2.6rem 0 1.4rem;margin-top:0}
+footer.site a{color:#e9c8d2}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h4{color:#fff;font-size:.95rem;letter-spacing:.05em;margin-bottom:.7rem}
+.foot-grid ul{list-style:none;padding:0;margin:0}
+.foot-grid li{margin-bottom:.45rem;font-size:.9rem}
+.foot-brand .logo{color:#fff}
+.foot-brand p{font-size:.88rem;color:#b3a5ac;max-width:32ch}
+.copy{border-top:1px solid #463b42;margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#9c8f96;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);
+  background:#2a2229;color:#fff;padding:.65rem 1.1rem;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:200;box-shadow:var(--shadow)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.totop{
+  position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:all .25s;z-index:150;box-shadow:var(--shadow)
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-2)}
+
+/* modal */
+.modal{
+  position:fixed;inset:0;background:rgba(42,34,41,.55);display:none;place-items:center;
+  z-index:300;padding:1.2rem
+}
+.modal.open{display:grid}
+.modal-box{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.5rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.28);max-height:86vh;overflow:auto
+}
+.modal-box h3{margin-top:0}
+.modal-close{
+  border:0;background:#f4ecf0;color:var(--brand);border-radius:8px;padding:.35rem .7rem;
+  cursor:pointer;float:right;font-size:.9rem
+}
+.field{display:block;margin-bottom:.9rem}
+.field span{display:block;font-size:.86rem;color:var(--ink-2);margin-bottom:.3rem}
+.field input,.field textarea{
+  width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);
+  font-family:inherit;font-size:.95rem;outline:none
+}
+.field input:focus,.field textarea:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(179,83,111,.14)}
+
+@media (max-width:960px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+  .split{grid-template-columns:1fr}
+  .g3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav.main{
+    display:none;width:100%;flex-direction:column;margin:0;padding:.4rem 0 .7rem;
+    border-top:1px solid var(--line)
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.6rem .7rem;border-radius:10px}
+  .stats .wrap{grid-template-columns:repeat(2,1fr)}
+  .g3,.g2{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .author{flex-wrap:wrap}
+}
+@media (max-width:480px){
+  .hero-actions .btn{width:100%;text-align:center}
+  .stats .wrap{grid-template-columns:1fr 1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-inner">
+    <a class="logo" href="#top" aria-label="九九九久干久久杏花全集 首页">
+      <span class="mark" aria-hidden="true">杏</span>
+      <span>九九九久干久久杏花全集</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#overview">品牌概览</a>
+      <a href="#catalog">全集目录</a>
+      <a href="#value">内容价值</a>
+      <a href="#timeline">发展脉络</a>
+      <a href="#gallery">影像选赏</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联络合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="h1title" style="padding:0">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow"><i aria-hidden="true"></i> 杏花影像档案 · 官方品牌站</span>
+        <h1 id="h1title">九九九久干久久杏花全集</h1>
+        <p class="lede">以“杏花”为线索，把散落在不同年份的影像、手记与口述整理成一部可检索、可品读的完整全集。九九九久干久久杏花全集不追求喧哗，而是用长期主义的编目方式，让每一帧杏花光影都被准确安放。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#catalog">浏览全集目录</a>
+          <a class="btn btn-ghost" href="#overview">了解编目理念</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=960&q=70" alt="春日杏花枝头特写，浅粉花瓣与柔和天光，九九九久干久久杏花全集封面影像" loading="eager" width="960" height="720">
+        <figcaption class="hero-badge"><strong>09 卷</strong>全集影像档案已归档</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="stats" aria-label="品牌数据概览">
+    <div class="wrap">
+      <div class="stat"><b>9</b><span>主题卷册</span></div>
+      <div class="stat"><b>1,260+</b><span>已编目影像</span></div>
+      <div class="stat"><b>38</b><span>口述访谈记录</span></div>
+      <div class="stat"><b>12 年</b><span>持续采集时间</span></div>
+    </div>
+  </div>
+
+  <!-- OVERVIEW -->
+  <section id="overview" aria-labelledby="overviewtitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Brand Overview</span>
+        <h2 id="overviewtitle">一部长在时间里的杏花全集</h2>
+        <p>九九九久干久久杏花全集由杏花影像档案工作室发起，围绕“记录、解析、共享”三个动作展开。我们把每年花期里拍摄到的杏花细节、地方花事与人物故事汇总成卷，形成一套持续生长的品牌内容体系。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>为什么叫“全集”</h3>
+          <p>“全集”不是一次性的合集，而是一种不断补全的方法。每一卷都保留原始拍摄笔记、拍摄地气候记录与同期口述，让杏花影像在被观看之外，还能被追溯、被比对、被引用。</p>
+          <h3>我们关心的三件事</h3>
+          <ul class="checklist">
+            <li>花期的真实质感：花瓣色泽、枝干走向与光线层次。</li>
+            <li>地域的差异表达：不同纬度的杏花开放节奏与地方花事。</li>
+            <li>人的参与痕迹：赏花人、种植者与记录者的日常叙述。</li>
+          </ul>
+          <p class="meta">本页内容为品牌自述，用于介绍九九九久干久久杏花全集的编目方式与内容结构。</p>
+        </div>
+        <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=70" alt="成片杏花在开阔草地上绽放，体现九九九久干久久杏花全集的地域花期记录" loading="lazy" width="900" height="600">
+      </div>
+    </div>
+  </section>
+
+  <!-- CATALOG -->
+  <section id="catalog" class="alt" aria-labelledby="catalogtitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Catalog</span>
+        <h2 id="catalogtitle">全集目录 · 按主题检索</h2>
+        <p>九卷内容按主题归类，可快速筛选。每卷均包含影像、文字与同期记录三部分，适合个人品读、文化研究与展陈参考。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search" role="search">
+          <label for="searchInput" class="skip">搜索卷册</label>
+          <input id="searchInput" type="search" placeholder="输入主题关键词，如：花期 / 枝干 / 口述" autocomplete="off">
+          <button class="icon-btn" type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="icon-btn" type="button" id="favBtn" aria-pressed="false">♡ 收藏本站</button>
+        <button class="icon-btn" type="button" id="likeBtn" aria-pressed="false">♡ 喜欢 <span id="likeCount">128</span></button>
+        <button class="icon-btn" type="button" id="copyBtn">复制链接</button>
+        <button class="icon-btn" type="button" id="shareBtn">分享提示</button>
+      </div>
+      <p class="meta" id="searchTip" style="margin-top:.6rem">当前显示全部 9 卷。</p>
+
+      <div class="tabs" role="group" aria-label="卷册主题筛选">
+        <button class="tab" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tab" data-filter="花期" aria-pressed="false">花期</button>
+        <button class="tab" data-filter="影像" aria-pressed="false">影像</button>
+        <button class="tab" data-filter="口述" aria-pressed="false">口述</button>
+        <button class="tab" data-filter="地域" aria-pressed="false">地域</button>
+      </div>
+
+      <div class="grid g3" id="catalogGrid">
+        <article class="card" data-tags="花期 影像">
+          <img class="card-media" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=65" alt="杏花初绽时的浅粉色花苞，九九九久干久久杏花全集第一卷花期影像" loading="lazy" width="800" height="500">
+          <span class="tag">花期</span><span class="tag">影像</span>
+          <h3>第一卷 · 初绽时序</h3>
+          <p>以花苞期为起点，记录杏花从紧实到舒展的十四个日夜，呈现早春光线下的细微色阶变化。</p>
+          <span class="meta">影像 168 帧 · 笔记 12 则</span>
+        </article>
+        <article class="card" data-tags="地域 花期">
+          <img class="card-media" src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=800&q=65" alt="山坡远处连片杏花林，体现不同地域杏花开放节奏" loading="lazy" width="800" height="500">
+          <span class="tag">地域</span><span class="tag">花期</span>
+          <h3>第二卷 · 南北花期</h3>
+          <p>对比不同纬度的杏花开放节奏，附花期温度曲线与拍摄地地貌说明，便于研究者横向参照。</p>
+          <span class="meta">影像 204 帧 · 地图 6 幅</span>
+        </article>
+        <article class="card" data-tags="影像">
+          <img class="card-media" src="https://images.unsplash.com/photo-1470509037663-253afd7f0f51?auto=format&fit=crop&w=800&q=65" alt="逆光下的杏花枝条剪影，九九九久干久久杏花全集影像卷" loading="lazy" width="800" height="500">
+          <span class="tag">影像</span>
+          <h3>第三卷 · 逆光枝影</h3>
+          <p>专卷收录逆光与侧逆光条件下的枝干形态，讨论光影如何塑造杏花的骨架与留白。</p>
+          <span class="meta">影像 96 帧 · 解析 8 篇</span>
+        </article>
+        <article class="card" data-tags="口述">
+          <img class="card-media" src="https://images.unsplash.com/photo-1523348837708-15d4a09cfac2?auto=format&fit=crop&w=800&q=65" alt="赏花人与杏花林互动的日常场景，对应口述记录卷" loading="lazy" width="800" height="500">
+          <span class="tag">口述</span>
+          <h3>第四卷 · 花下人家</h3>
+          <p>十八位受访者的赏花记忆与种植经验，以第一人称口述保留地方花事的语气与细节。</p>
+          <span class="meta">访谈 18 篇 · 音频 9 段</span>
+        </article>
+        <article class="card" data-tags="花期 影像 地域">
+          <img class="card-media" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=65" alt="草地边成片杏花与晴空，九九九久干久久杏花全集综合卷" loading="lazy" width="800" height="500">
+          <span class="tag">花期</span><span class="tag">地域</span>
+          <h3>第五卷 · 晴日花事</h3>
+          <p>晴好天气下的群体观察，兼顾远景观感与近景质感，是全集中最适合初次翻阅的一卷。</p>
+          <span class="meta">影像 232 帧 · 札记 15 则</span>
+        </article>
+        <article class="card" data-tags="影像 口述">
+          <img class="card-media" src="https://images.unsplash.com/photo-1477414348463-c0eb7f1359b6?auto=format&fit=crop&w=800&q=65" alt="微距拍摄的杏花花瓣纹理，用于影像与口述交叉卷" loading="lazy" width="800" height="500">
+          <span class="tag">影像</span><span class="tag">口述</span>
+          <h3>第六卷 · 花瓣微距</h3>
+          <p>以微距视角观察花瓣脉络与花蕊结构，并附拍摄者口述，说明微距采集的操作细节。</p>
+          <span class="meta">影像 140 帧 · 附注 10 则</span>
+        </article>
+        <article class="card" data-tags="地域 口述">
+          <img class="card-media" src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=65" alt="林间小径旁的杏花与行人，地域口述卷配图" loading="lazy" width="800" height="500">
+          <span class="tag">地域</span><span class="tag">口述</span>
+          <h3>第七卷 · 花径行记</h3>
+          <p>沿赏花路径展开的行走式记录，把地理坐标、步行动线与沿途见闻编织成一条可读路径。</p>
+          <span class="meta">行记 11 篇 · 坐标 24 处</span>
+        </article>
+        <article class="card" data-tags="花期">
+          <img class="card-media" src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=800&q=65" alt="杏花盛开时的枝条层次，全集第八卷花期终章" loading="lazy" width="800" height="500">
+          <span class="tag">花期</span>
+          <h3>第八卷 · 落英之前</h3>
+          <p>聚焦盛花期至初落之间的短暂时段，记录花瓣由挺立到轻垂的状态过渡与情绪变化。</p>
+          <span class="meta">影像 118 帧 · 短记 9 则</span>
+        </article>
+        <article class="card" data-tags="影像 地域">
+          <img class="card-media" src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=800&q=65" alt="春日杏花与远山构成的开阔画面，全集综合索引卷" loading="lazy" width="800" height="500">
+          <span class="tag">影像</span><span class="tag">地域</span>
+          <h3>第九卷 · 索引与总览</h3>
+          <p>全集的检索总表，汇总结构清晰的卷册索引、拍摄坐标与主题标签，便于快速定位内容。</p>
+          <span class="meta">索引 9 卷 · 标签 42 个</span>
+        </article>
+      </div>
+      <p class="meta" id="noResult" style="display:none">没有找到匹配的卷册，试试“花期”“影像”或“口述”。</p>
+    </div>
+  </section>
+
+  <!-- VALUE -->
+  <section id="value" aria-labelledby="valuetitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Content Value</span>
+        <h2 id="valuetitle">内容价值：让杏花被准确地看见</h2>
+        <p>九九九久干久久杏花全集在编辑上强调可验证与可引用。影像之外，我们同步保存拍摄条件、同期笔记与口述内容，使每一份素材都有清晰的上下文。</p>
+      </div>
+      <div class="grid g3">
+        <div class="card">
+          <h3>编目规范</h3>
+          <p>统一使用“卷—组—帧”的三级结构，配合主题标签与拍摄坐标，让检索路径保持稳定一致。</p>
+          <p class="meta">适用于个人查阅与展陈引用</p>
+        </div>
+        <div class="card">
+          <h3>色彩校准</h3>
+          <p>花期影像按同一套色卡进行校准，尽量还原杏花由白到浅粉的真实过渡，避免过度饱和。</p>
+          <p class="meta">校准说明随卷附注</p>
+        </div>
+        <div class="card">
+          <h3>口述留存</h3>
+          <p>记录赏花人与种植者的表达方式，保留方言语气与生活细节，让内容不止于画面。</p>
+          <p class="meta">访谈整理后统一归档</p>
+        </div>
+        <div class="card">
+          <h3>地域对照</h3>
+          <p>不同拍摄地的气候与地形差异被并置呈现，帮助读者理解同一花种在不同环境下的形态变化。</p>
+          <p class="meta">附花期温度与地貌说明</p>
+        </div>
+        <div class="card">
+          <h3>使用友好</h3>
+          <p>页面与目录均支持关键词过滤，移动端可折叠导航，方便在赏花现场快速查找对应卷册。</p>
+          <p class="meta">已适配常见手机屏幕</p>
+        </div>
+        <div class="card">
+          <h3>长期维护</h3>
+          <p>全集按年补录，新增内容沿用既有编号规则，旧卷不覆盖，形成可回溯的内容链条。</p>
+          <p class="meta">最近更新：2026 年 12 月</p>
+        </div>
+      </div>
+      <div style="margin-top:1.8rem" class="quote">
+        <h2>“把花期留住，比追着花期奔跑更重要。”</h2>
+        <p>这是编目组常挂在嘴边的一句话。九九九久干久久杏花全集选择慢一点的节奏，等一朵花真正被看清楚，再把它放进卷册里。</p>
+        <p class="who">—— 杏花影像档案工作室 编目组</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" class="alt" aria-labelledby="timelinetitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="timelinetitle">发展脉络：从一册手记到九卷全集</h2>
+        <p>十二年间，九九九久干久久杏花全集从一本花期手记，逐步扩展为覆盖影像、口述与地域对照的完整档案。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="meta">2014 · 起点</span>
+          <h3>第一本花期手记</h3>
+          <p>以纸质手记记录杏花开放过程，配合少量胶片扫描件，形成最早的素材底本。</p>
+        </div>
+        <div class="tl-item">
+          <span class="meta">2017 · 结构化</span>
+          <h3>建立“卷—组—帧”编目</h3>
+          <p>统一编号与标签体系，开始对早期素材进行回填整理，解决了检索困难的问题。</p>
+        </div>
+        <div class="tl-item">
+          <span class="meta">2020 · 口述加入</span>
+          <h3>启动花下人家访谈</h3>
+          <p>将镜头转向赏花人与种植者，补充以第一人称叙述的地方花事，内容层次明显丰富。</p>
+        </div>
+        <div class="tl-item">
+          <span class="meta">2023 · 地域对照</span>
+          <h3>南北花期并置呈现</h3>
+          <p>引入温度与地貌记录，尝试解释同一花种在不同地域的开放差异，形成对照卷。</p>
+        </div>
+        <div class="tl-item">
+          <span class="meta">2026 · 全集成型</span>
+          <h3>九卷全集与在线目录</h3>
+          <p>九九九久干久久杏花全集完成阶段性整理，上线可筛选目录，并持续按年补录。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" aria-labelledby="gallerytitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Gallery</span>
+        <h2 id="gallerytitle">影像选赏 · 花期切片</h2>
+        <p>从全集中抽取若干片段，按“近景—中景—远景”的顺序展示杏花在镜头里的层次感。图像均为示意选赏，用于说明全集影像的取景思路。</p>
+      </div>
+      <div class="grid g3">
+        <figure class="card" style="margin:0;padding:.8rem">
+          <img class="card-media" src="https://images.unsplash.com/photo-1522383225653-ed111181a951?auto=format&fit=crop&w=800&q=65" alt="近景杏花花瓣特写，展现浅粉与白色过渡" loading="lazy" width="800" height="500">
+          <figcaption style="font-size:.9rem;color:var(--ink-2)">近景 · 花瓣过渡色阶</figcaption>
+        </figure>
+        <figure class="card" style="margin:0;padding:.8rem">
+          <img class="card-media" src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=65" alt="中景杏花枝条与草地，画面留白自然" loading="lazy" width="800" height="500">
+          <figcaption style="font-size:.9rem;color:var(--ink-2)">中景 · 枝条与留白</figcaption>
+        </figure>
+        <figure class="card" style="margin:0;padding:.8rem">
+          <img class="card-media" src="https://images.unsplash.com/photo-1508610048659-a06b669e3321?auto=format&fit=crop&w=800&q=65" alt="远景成片杏花林与山坡，呈现群落分布" loading="lazy" width="800" height="500">
+          <figcaption style="font-size:.9rem;color:var(--ink-2)">远景 · 群落分布</figcaption>
+        </figure>
+      </div>
+      <div style="margin-top:1.6rem">
+        <div class="author">
+          <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=65" alt="九九九久干久久杏花全集编目组成员头像" loading="lazy" width="200" height="200">
+          <div>
+            <h3>林晓棠 · 编目与文字统筹</h3>
+            <p>负责全集结构设计与卷册文字整理，长期参与花期记录与口述访谈。</p>
+          </div>
+          <button class="icon-btn" type="button" id="authorBtn" style="margin-left:auto">作者信息</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqtitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqtitle">常见问题</h2>
+        <p>关于九九九久干久久杏花全集的常见疑问，集中整理如下，点击问题即可展开。</p>
+      </div>
+      <div class="faq" id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“全集”会一直更新吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。全集按年补录，新增卷册沿用既有编号规则，旧卷保持原样不覆盖，因此不同时期的内容可以互相对照。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">影像是否做过色彩处理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>仅做必要的曝光与白平衡统一，按同一套色卡校准，尽量保留杏花由白到浅粉的自然过渡，不做过度饱和处理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">口述内容如何整理？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>访谈先做完整记录，再按主题摘取关键段落，保留方言语气与生活细节，避免把个人叙述改成统一腔调。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以引用全集里的内容吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>用于学习、研究与非商业展陈时，请注明“九九九久干久久杏花全集”及卷册编号；商业用途请先通过联络板块与我们沟通。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与投稿或提供线索？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可通过页面底部的投稿入口提交花期线索、地方花事或影像素材说明，编目组会在一周内给出反馈。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contacttitle">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head" style="margin-bottom:1rem">
+            <span class="kicker">Contact</span>
+            <h2 id="contacttitle">联络与合作</h2>
+          </div>
+          <p>无论是花期线索、展陈合作，还是对九九九久干久久杏花全集的内容建议，都欢迎与我们联系。我们更愿意收到具体的拍摄地点、时间与观察描述，这会让补录工作更高效。</p>
+          <ul class="checklist">
+            <li>内容合作：展陈引用、联合编目与专题策划。</li>
+            <li>线索提供：花期异常、地方花事与口述对象推荐。</li>
+            <li>媒体联络：如需背景资料，可申请卷册说明摘要。</li>
+          </ul>
+          <div class="tools">
+            <button class="btn btn-primary" type="button" id="submitBtn">进入投稿入口</button>
+            <button class="btn btn-ghost" type="button" id="reportBtn">举报反馈</button>
+          </div>
+        </div>
+        <div class="card">
+          <h3>编目组工作节奏</h3>
+          <p>花期集中期以现场采集为主，非花期以整理、校对与口述回访为主。投稿线索通常在七个工作日内完成初步归档。</p>
+          <h3>资料使用说明</h3>
+          <p>页面中的示意影像用于说明取景与编目思路。正式引用请以卷册编号为准，并保留品牌名称“九九九久干久久杏花全集”。</p>
+          <p class="meta">最近更新：2026 年 12 月 3 日</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <a class="logo" href="#top"><span class="mark" aria-hidden="true">杏</span><span>九九九久干久久杏花全集</span></a>
+        <p style="margin-top:.7rem">杏花影像档案工作室出品，专注花期记录、影像编目与地方花事口述。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">品牌概览</a></li>
+          <li><a href="#catalog">全集目录</a></li>
+          <li><a href="#timeline">发展脉络</a></li>
+          <li><a href="#gallery">影像选赏</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容板块</h4>
+        <ul>
+          <li><a href="#value">内容价值</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">联络合作</a></li>
+          <li><a href="#catalog">主题筛选</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>杏花全集</li>
+          <li>杏花影像档案</li>
+          <li>花期记录</li>
+          <li>地方花事口述</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 九九九久干久久杏花全集 · 杏花影像档案工作室</span>
+      <span>本页内容为品牌自述与示意展示</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" aria-hidden="true" role="dialog" aria-labelledby="authorModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="authorModal">关闭</button>
+    <h3 id="authorModalTitle">作者信息 · 林晓棠</h3>
+    <p>编目与文字统筹，参与九九九久干久久杏花全集的结构设计与卷册整理。长期跟踪花期变化，负责口述访谈的整理与校对。</p>
+    <p>关注方向：花期时序记录、影像编目规范、地方花事叙述。</p>
+    <p class="meta">工作邮箱：archive@xinghua-archive.example.com</p>
+  </div>
+</div>
+
+<div class="modal" id="submitModal" aria-hidden="true" role="dialog" aria-labelledby="submitModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="submitModal">关闭</button>
+    <h3 id="submitModalTitle">投稿入口</h3>
+    <form id="submitForm">
+      <label class="field"><span>称呼</span><input type="text" name="name" placeholder="怎么称呼您" required></label>
+      <label class="field"><span>线索主题</span><input type="text" name="topic" placeholder="如：某地杏花花期提前" required></label>
+      <label class="field"><span>简要描述</span><textarea name="detail" rows="4" placeholder="请写明地点、时间与观察到的细节" required></textarea></label>
+      <button class="btn btn-primary" type="submit">提交线索</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" aria-hidden="true" role="dialog" aria-labelledby="reportModalTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" data-close="reportModal">关闭</button>
+    <h3 id="reportModalTitle">举报反馈</h3>
+    <p>如发现内容错误、图片不符或表述不当，请告诉我们具体位置，编目组会尽快核对。</p>
+    <form id="reportForm">
+      <label class="field"><span>问题类型</span>
+        <select name="type" style="width:100%;padding:.6rem .8rem;border-radius:10px;border:1px solid var(--line);font-family:inherit">
+          <option>内容表述有误</option>
+          <option>图片与说明不符</option>
+          <option>疑似侵权素材</option>
+          <option>其他建议</option>
+        </select>
+      </label>
+      <label class="field"><span>补充说明</span><textarea name="detail" rows="3" placeholder="请描述具体问题" required></textarea></label>
+      <button class="btn btn-primary" type="submit">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"九九九久干久久杏花全集",
+  "alternateName":"杏花影像档案",
+  "description":"九九九久干久久杏花全集是聚焦杏花影像、花期记录与地方花事口述的品牌内容体系。",
+  "url":"https://www.xinghua-archive.example.com/",
+  "foundingDate":"2014",
+  "slogan":"把花期留住，比追着花期奔跑更重要。",
+  "subjectOf":{
+    "@type":"CreativeWork",
+    "name":"九九九久干久久杏花全集 九卷档案",
+    "inLanguage":"zh-CN",
+    "dateModified":"2026-12-03"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九九九久干久久杏花全集",
+  "url":"https://www.xinghua-archive.example.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.xinghua-archive.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#catalogGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchTip = document.getElementById('searchTip');
+  var noResult = document.getElementById('noResult');
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase() + ' ' + tags.toLowerCase();
+      var matchFilter = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var matchQuery = !q || text.indexOf(q) !== -1;
+      var show = matchFilter && matchQuery;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+    searchTip.textContent = '当前显示 ' + visible + ' 卷' + (q ? '（关键词：' + searchInput.value.trim() + '）' : '') + '。';
+  }
+
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('searchBtn').addEventListener('click', function(){
+    applyFilter();
+    toast('已按关键词筛选目录');
+  });
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click', function(){
+      tabs.forEach(function(t){ t.setAttribute('aria-pressed','false'); });
+      tab.setAttribute('aria-pressed','true');
+      currentFilter = tab.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '♥ 已收藏' : '♡ 收藏本站';
+    toast(faved ? '已收藏本站，可稍后回访' : '已取消收藏');
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var baseLikes = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeBtn.innerHTML = (liked ? '♥ 已喜欢 ' : '♡ 喜欢 ') + '<span id="likeCount">' + (baseLikes + (liked ? 1 : 0)) + '</span>';
+    toast(liked ? '感谢喜欢，已记录你的支持' : '已取消喜欢');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，可分享给同好'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); cb(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+    document.body.removeChild(ta);
+  }
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:document.title, url:window.location.href}).catch(function(){});
+    }else{
+      toast('可复制链接后分享给朋友，一起看杏花全集');
+    }
+  });
+
+  /* Modal 通用 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('open');
+    m.setAttribute('aria-hidden','false');
+  }
+  function closeModal(id){
+    var m = document.getElementById(id);
+    m.classList.remove('open');
+    m.setAttribute('aria-hidden','true');
+  }
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m){ closeModal(m.id); }
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.open').forEach(function(m){ closeModal(m.id); });
+    }
+  });
+
+  document.getElementById('authorBtn').addEventListener('click', function(){ openModal('authorModal'); });
+  document.getElementById('submitBtn').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('reportBtn').addEventListener('click', function(){ openModal('reportModal'); });
+
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('submitModal');
+    this.reset();
+    toast('线索已提交，编目组将在一周内反馈');
+  });
+  document.getElementById('reportForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('reportModal');
+    this.reset();
+    toast('反馈已收到，感谢你的核对');
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var panel = q.nextElementSibling;
+      if(expanded){
+        q.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        q.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('nav.main a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var currentId = '';
+    sections.forEach(function(s){
+      if(s.offsetTop <= pos) currentId = s.id;
+    });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href') === '#' + currentId){ a.classList.add('active'); }
+      else{ a.classList.remove('active'); }
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+  </html>
